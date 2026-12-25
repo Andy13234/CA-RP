@@ -3,7 +3,8 @@ name: Publish CA$RP release
 on:
   push:
     tags:
-      - "v0.4.0-beta.1"
+      - "v*"
+
 permissions:
   contents: write
 
@@ -20,13 +21,13 @@ jobs:
           prerelease: true
           generate_release_notes: false
           body: |
-            CA$RP early access player release for Windows x64.
+            CA$RP early access player release for Windows x64. This corrects the previous bundle mismatch: the in-game client is now 0.4.0-beta.2 to match the launcher and server.
 
             **Prerequisite:** a working GTA VI PC installation with M3llow's Better Larp.
             The game and Better Larp are not included. This player download does not include certified host tools.
 
             The source archive and SHA-256 checksums are attached. Server resources such as jobs can be updated by a server owner without players reinstalling the launcher; client feature changes may require a launcher update.
           files: |
-            downloads/CA-RP-v0.4.0-beta.1-windows-x64.zip
-            downloads/CA-RP-v0.4.0-beta.1-source.zip
+            downloads/CA-RP-${{ github.ref_name }}-windows-x64.zip
+            downloads/CA-RP-${{ github.ref_name }}-source.zip
             downloads/SHA256SUMS.txt
