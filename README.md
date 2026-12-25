@@ -1,21 +1,20 @@
 # CA$RP website
 
-The public CA$RP project site. It is a static website and does not need a server process.
+Public project site and Windows player downloads for CA$RP.
 
-## GitHub Pages
+- Site: https://andy13234.github.io/CA-RP/
+- Community: https://discord.gg/QPaHWTVnd
+- Player builds and corresponding source: [GitHub Releases](https://github.com/Andy13234/CA-RP/releases)
 
-The workflow in `.github/workflows/pages.yml` builds and publishes the repository on pushes to `main`. The expected URL is:
+The public player download contains the CA$RP launcher and game client. It does not
+include GTA VI, Better Larp, or the certified host server program. Players need a
+working GTA VI PC setup with M3llow's Better Larp. Hosting remains limited to approved
+community members.
 
-`https://andy13234.github.io/CA-RP/`
+Jobs and other resources can be updated by a server owner and delivered by the server
+without replacing the player launcher. Launcher or in-game client features may require
+an automatic client update.
 
-GitHub may take a few minutes after the first push to finish publishing. Check the repository's **Actions** tab for the Pages deployment.
-
-## Current project status
-
-- The public player download is not published yet. The current launcher is a development build and still uses the upstream update source.
-- Host downloads will be shared with approved community members after the CA$RP host release and approval process are ready.
-- The CA$RP logo is supplied by the project owner and is not covered by the MIT license in this repository.
-
-## Fonts
-
-The Barlow and Barlow Condensed font files in `assets/fonts/` are provided under the SIL Open Font License. Their license texts are alongside the files.
+The CA$RP logo was supplied by the project owner and is not covered by this repository's
+MIT license. The game client source and its notices are distributed under the licenses
+listed in each release asset.
